@@ -1,0 +1,55 @@
+{
+	"name": "@yossidavid/cardcom-sdk",
+	"version": "0.1.0",
+	"description": "Unofficial TypeScript SDK for the Cardcom payment API",
+	"type": "module",
+	"main": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"exports": {
+		".": {
+			"import": "./dist/index.js",
+			"types": "./dist/index.d.ts"
+		}
+	},
+	"files": ["dist", "README.md", "LICENSE"],
+	"scripts": {
+		"dev": "tsc --watch",
+		"build": "tsc",
+		"prepublishOnly": "pnpm build",
+		"example": "tsx examples/create-payment.ts",
+		"example:result": "tsx examples/get-low-profile-result.ts",
+		"example:webhook": "tsx examples/webhook-handler.ts"
+	},
+	"keywords": [
+		"cardcom",
+		"payment",
+		"israel",
+		"sdk",
+		"typescript",
+		"low-profile",
+		"sleek"
+	],
+	"author": "yossidavid",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/yossidavid/cardcom-sdk"
+	},
+	"bugs": {
+		"url": "https://github.com/yossidavid/cardcom-sdk/issues"
+	},
+	"homepage": "https://github.com/yossidavid/cardcom-sdk#readme",
+	"publishConfig": {
+		"access": "public"
+	},
+	"engines": {
+		"node": ">=18"
+	},
+	"packageManager": "pnpm@10.33.2",
+	"devDependencies": {
+		"@types/node": "^26.0.0",
+		"dotenv": "^17.4.2",
+		"tsx": "^4.21.0",
+		"typescript": "^6.0.3"
+	}
+}
